@@ -1,0 +1,13 @@
+{"version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "echo 'Session started'",
+        "powershell": "Write-Host 'Session started'",
+        "cwd": ".",
+        "timeoutSec": 30
+      }
+    ]
+  }
+}
